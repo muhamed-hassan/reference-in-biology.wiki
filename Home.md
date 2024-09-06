@@ -1,4 +1,4 @@
-![dna-7090994_1280](https://github.com/muhamed-hassan/reference-in-biology/assets/17825804/2dad1d6e-873f-4f9a-8801-17a714ff432b)
+![biology-lab-element-vector](https://github.com/muhamed-hassan/reference-in-biology/assets/17825804/3fb928ea-ebac-4548-8dc9-5d546c4a2cc4)
 
 ***
 
