@@ -1,7 +1,3 @@
-
-
-***
-
 # Theories:
 
 [Biology](https://en.wikipedia.org/wiki/Biology)
