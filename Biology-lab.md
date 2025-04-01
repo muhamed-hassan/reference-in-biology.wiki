@@ -36,4 +36,8 @@
 
 ![1689219067519](https://github.com/user-attachments/assets/75818609-6aea-437d-b816-3e7ba092a00d)
 
+![gettyimages-1173573298-1024x1024](https://github.com/user-attachments/assets/55486665-3a2b-44d9-996b-d7e6555c2d8a)
+
+![61brF0h317L _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/c02b897c-091c-4983-b297-fc57caf3ebbf)
+
 ![large-GettyImages-904816286-In_Article_Image](https://github.com/user-attachments/assets/73942660-5bba-4f79-ba9f-863ce75be4d9)
