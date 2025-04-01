@@ -36,7 +36,7 @@
 
 ![1689219067519](https://github.com/user-attachments/assets/75818609-6aea-437d-b816-3e7ba092a00d)
 
-![gettyimages-1173573298-1024x1024](https://github.com/user-attachments/assets/55486665-3a2b-44d9-996b-d7e6555c2d8a)
+![gettyimages-1173330886-1024x1024](https://github.com/user-attachments/assets/54ea845f-2dc6-4829-90c2-0231d0917a09)
 
 ![61brF0h317L _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/c02b897c-091c-4983-b297-fc57caf3ebbf)
 
