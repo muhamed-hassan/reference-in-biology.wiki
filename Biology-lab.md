@@ -32,8 +32,6 @@
 
 ![28fb2360-730e-4ee3-b82a-f27f2c3c8b65](https://github.com/user-attachments/assets/6603847f-dbb3-4f61-bf0c-b3ab81a3329c)
 
-![61OkgQ3nU0L](https://github.com/user-attachments/assets/30de79f4-6900-4ecf-8e51-b1bc52666e8e)
-
 ![81cgkUdWmXL _SL1500_](https://github.com/user-attachments/assets/49971dc7-989b-4891-8350-077262379bf2)
 
 ![1689219067519](https://github.com/user-attachments/assets/75818609-6aea-437d-b816-3e7ba092a00d)
